@@ -1,12 +1,7 @@
 <?php
+
 namespace ddn\sapp\helpers;
-/*
-// File name   : asn1.php
-// Version     : 1.0.1
-// Last Update : 2024-04-30
-// Author      : Hida - https://github.com/hidasw
-// License     : GNU GPLv3
-*/
+
 /**
  * @class asn1
  * Create/Parsing asn.1 in hex form

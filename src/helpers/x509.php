@@ -1,12 +1,7 @@
 <?php
+
 namespace ddn\sapp\helpers;
-/*
-// File name   : x509.php
-// Version     : 1.1
-// Last Update : 2024-04-30
-// Author      : Hida - https://github.com/hidasw
-// License     : GNU GPLv3
-*/
+
 /**
  * @class x509
  * Perform some x509 operation
