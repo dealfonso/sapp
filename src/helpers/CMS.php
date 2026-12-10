@@ -1,12 +1,7 @@
 <?php
+
 namespace ddn\sapp\helpers;
-/*
-// File name   : CMS.php
-// Version     : 1.1
-// Last Update : 2024-05-02
-// Author      : Hida - https://github.com/hidasw
-// License     : GNU GPLv3
-*/
+
 /**
  * @class cms
  * Manage CMS(Cryptographic Message Syntax) Signature for SAPP PDF
